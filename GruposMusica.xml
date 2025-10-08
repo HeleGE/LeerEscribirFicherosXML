@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Musicos>
+    <Musico discografica="HolaRecords" pais_de_origen="cancun">
+        <nombre>The Wonder Years</nombre>
+        <anyo_formacion>2005</anyo_formacion>
+        <genero>Punk-Popjuan</genero>
+        <frontman/>
+        <discos>
+            <disco>caracola</disco>
+            <disco>hola</disco>
+        </discos>
+    </Musico>
+    <Musico discografica="HolaRecords" pais_de_origen="ucrania">
+        <nombre>La Polla Records</nombre>
+        <anyo_formacion>1980</anyo_formacion>
+        <genero>Punkpablo</genero>
+        <frontman/>
+        <discos>
+            <disco>caracola</disco>
+            <disco>hola</disco>
+        </discos>
+    </Musico>
+    <Musico discografica="HolaRecords" pais_de_origen="jdjla">
+        <nombre>Phoebe Bridgers</nombre>
+        <anyo_formacion>2012</anyo_formacion>
+        <genero>Indie-folkcarmen</genero>
+        <frontman/>
+        <discos>
+            <disco>caracola</disco>
+            <disco>hola</disco>
+        </discos>
+    </Musico>
+</Musicos>
